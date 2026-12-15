@@ -1,0 +1,31 @@
+{
+  "name": "igo3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Go (igo/baduk) on a 3D board, with KataGo running in the browser. 19x19, 13x13 and 9x9.",
+  "license": "MIT",
+  "author": "haruka_apps",
+  "homepage": "https://harukaappscreate.github.io/igo3d/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harukaappscreate/igo3d.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "setup:model": "node scripts/setup-models.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3"
+  }
+}
